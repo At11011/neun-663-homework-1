@@ -1,0 +1,263 @@
+\input{./src/main.sty}
+% Additional SI unit for Fahrenheit
+\DeclareSIUnit\fahrenheit{\degree F}
+
+\begin{document}
+
+% Include title page
+\input{./src/titlepage.tex}
+
+\begin{landscape}
+  \hspace{-1.5cm}
+  \begin{minipage}{\textwidth}
+    \vspace{5 cm}
+    \begin{minipage}{0.49\textwidth}
+      \captionof*{table}{\textbf{Table 3.1: Definitions and symbols used in
+      collision kinematics}}
+      \centering
+      \begin{tabular}{|l|l|}
+        \hline
+        $E_0$ & energy of the incident particle \\
+        \hline
+        $E_c$ & total kinetic energy in the center-of-mass system \\
+        \hline
+        $E_1$ & laboratory energy of the scattered projectile \\
+        \hline
+        $E_2$ & laboratory energy of the recoiling target \\
+        \hline
+        $T$ & energy $E_2$ transferred to the target atom \\
+        \hline
+        $\theta_c$ & center-of-mass variable scattering angle defined
+        in Fig. 3.7 \\
+        \hline
+        $K$ & backscattering kinematic factor $E_1/E_0$ \\
+        \hline
+        $M_1$ & mass of the incident projectile \\
+        \hline
+        $M_2$ & mass of the target projectile \\
+        \hline
+        $M_c$ & reduced mass in center-of-mass system \\
+        \hline
+        $\mu$ & mass ratio $M_1/M_2$ \\
+        \hline
+        $v_0$ & velocity of the incident projectile in laboratory
+        coordinates \\
+        \hline
+        $v_1$ & velocity of the scattered projectile in laboratory
+        coordinates \\
+        \hline
+        $v_2$ & velocity of the recoiling atom in laboratory coordinates \\
+        \hline
+        $v_c$ & velocity of the reduced mass in center-of-mass coordinates \\
+        \hline
+        $v_\text{ion}$ & velocity of the incident projectile (ion) in
+        center-of-mass coordinates \\ \hline $v_\text{atom}$ &
+        velocity of the target atom in center-of-mass
+        coordinates \\
+        \hline
+        $\theta$ & laboratory angle of the scattered projectile \\
+        \hline
+        $\theta_c$ & center-of-mass angle of the scattered projectile \\
+        \hline
+        $\theta_m$ & maximum laboratory angle for $M_1$ scattering
+        ($M_1 > M_2$) \\
+        \hline
+        $\phi$ & laboratory angle of the recoiling target atom \\
+        \hline
+        $\phi_c$ & center-of-mass angle of the recoiling target atom \\
+        \hline
+        $\pi$ & $\pi = \SI{180}{\degree} = \theta_c + \phi_c$ \\
+        \hline
+      \end{tabular}
+    \end{minipage}
+    \hspace{2cm}
+    \begin{minipage}{0.49\textwidth}
+      \captionof*{table}{\textbf{Table 3.2: Relationships between energy and
+      scattering angles}}
+      \centering
+      \begin{tabular}{|l|l|}
+        \hline
+        Center-of-mass energy & $E_c = \frac{M_2 E_0}{M_1 + M_2} =
+        \frac{E_0}{1 + \mu}; \mu = \frac{M_1}{M_2}$ \\
+        \hline
+        Laboratory energy of the scattered
+        & $K = \frac{E_1}{E_0} =
+        \frac{\left[\mu\cdot\cos\theta+(1-\mu^2\sin^2\theta)^{1/2}\right]^2}{(1+\mu)^2}$
+        \\
+        projectile for $M_1 \le M_2$ & $\theta \le \sin^{-1}(1/\mu)$ \\
+        \hline
+        Laboratory energy of the recoil & $\frac{E_2}{E_0} = 1 =
+        \frac{E_1}{E_0} = \frac{4M_1M_2}{(M_1 + M_2)^2}\cos^2\phi =$ \\
+        nucleus &
+        $\frac{4\mu}{(1+\mu)^2}\cos^2\phi=\frac{4\mu}{(1+\mu)^2}\sin^2\left(\frac{\phi_c}{2}\right)$
+        \\
+        \color{red}{\text{In many books, the energy}} & \text{where} $\phi \le
+        \frac{\pi}{2}$ \\
+        \color{red}{\text{\textit{transferred} to the target}} & \\
+        \color{red}{\text{atom, $E_2$, is referred to as $T$.}} & \\
+        \hline
+        Laboratory angle of the recoil & \multirow{2}{*}{$\phi =  \frac{\pi -
+          \theta_c}{2} = \frac{\phi_c}{2} \hspace{0.5 cm} \sin\phi =
+        \left(\frac{M_1E_1}{M_2E_2}\right)^{1/2}$}\\
+        nucleus & \\
+        \hline
+        Laboratory angle of the scattered &  $\tan\theta =
+        \frac{M_2\sin\theta_c}{M_1 + M_2\cos\theta_c}$ \\
+        projectile & \\
+        \hline
+        Center-of-mass angle of the scattered & $\theta_c = \pi - 2\phi =
+        \pi - \phi_c$ \\
+      projectile  &  When $M_1 \le M)2 \rightarrow \mu \le 1, \theta_c$
+      is defined for all \\
+      & $\theta \le \pi$ and $\theta_c = \theta +
+      \sin^{-1}(\mu\sin(\theta)).$ \\
+      & When $M_1 > M_2 \rightarrow \mu > 1, \theta_c$ is double valued \\
+      & and the laboratory scattering angle is limited to the \\
+      & range $\phi \le \sin^{-1}(1/\mu).$ In this case: \\
+      & $\theta_c + \theta + \sin^{-1}(\mu\sin\theta)$ \\\
+      & or: \\
+      & $\theta_c + \pi + \theta - \sin^{-1}(\mu\sin\theta)$ \\
+      \hline
+    \end{tabular}
+  \end{minipage}
+  \hfill
+\end{minipage}
+\pagebreak
+\vspace*{4cm}
+\begin{center}
+  \input{./src/lab_to_center_of_mass.tex}
+\end{center}
+\end{landscape}
+
+\pagebreak
+
+\section*{Problem 1}
+
+\begin{empheq}[box=\fcolorbox{red}{white}]{equation*}
+T = E_0\frac{4M_1M_2}{(M_1+M_2)^2}\sin^2\frac{\theta_c}{2}
+\end{empheq}
+
+\begin{align*}
+T = E_2 = E_0\frac{4M_1M_2}{(M_1+M_2)^2}\cos^2\phi
+\end{align*}
+
+Show that:
+
+\begin{empheq}[box=\fcolorbox{black}{white}]{equation*}
+\sin^2\left(\frac{\Theta_c}{2}\right) = \cos^2\phi
+\end{empheq}
+
+\pagebreak
+
+\begin{minipage}{\textwidth}
+\begin{minipage}{0.49\textwidth}
+  All reactors produce fast neutrons; some reactors slow them down, others
+  do not.
+
+  \textbf{Where fast neutrons come from}
+
+  In nuclear fission (e.g. U-235, Pu-239);
+  \begin{itemize}
+    \item Neutrons are \textbf{born fast}
+    \item Typical initial energy:
+      \begin{empheq}[box=\fcolorbox{black}{white}]{equation*}
+        E_m \sim \SIrange{1}{2}{\mega\electronvolt}
+      \end{empheq}
+  \end{itemize}
+
+  So \textbf{\SI{100}{\percent} of fission neutrons start out fast.}
+\end{minipage}
+\hfill
+\begin{minipage}{0.49\textwidth}
+  \textbf{What happens next depends on the reactor type}
+
+  \begin{enumerate}
+    \item \textbf{Termal reactors (most power reactors)}
+      Examples: light-water reactors, heavy-water reactors,
+      graphite-moderated reactors
+
+      \begin{itemize}
+        \item Fast neutrons are \textbf{slowed down (moderated)} by:
+          \begin{itemize}
+            \item light water
+            \item heavy water
+            \item graphite
+          \end{itemize}
+        \item Resulting neutron population:
+          \begin{itemize}
+            \item Mostly \textbf{thermal neutrons}
+              ($\sim\SI{0.025}{\electronvolt}$)
+            \item But \textbf{fast neutrons still exist:}
+              \begin{itemize}
+                \item near the fuel
+                \item between collisions
+                \item as a high-energy tail of the spectrum
+              \end{itemize}
+          \end{itemize}
+        \item \textbf{Fast neutrons are present but not dominant}
+      \end{itemize}
+  \end{enumerate}
+\end{minipage}
+\end{minipage}
+
+\pagebreak
+
+\section*{Problem 2}
+
+How much energy is transferred by a fast neutron, \SI{2}{\mega\electronvolt},
+colliding head on with:
+
+\begin{enumerate}[a)]
+\item Carbon
+\item Oxygen
+\item Hydrogen
+\item The elements in heavy water
+\item Iron
+\end{enumerate}
+
+\pagebreak
+
+\section*{Problem 3}
+
+Why are C, water, and heavy water chosen as moderators in fission reactors?
+
+\pagebreak
+
+\section*{Problem 4}
+
+Calculate the energy transferred from a \SI{2}{\mega\electronvolt}
+neutron colliding with hydrogen, where hydrogen is:
+
+\begin{enumerate}[a)]
+\item Scattered at \SI{10}{\degree}
+\item Scattered at \SI{30}{\degree}
+\item Scattered at \SI{60}{\degree}
+\item Scattered at \SI{88}{\degree}
+\end{enumerate}
+
+\pagebreak
+
+\section*{Problem 5}
+
+What are the scattering angles of the neutron for the four scattering
+events listed in Problem 4?
+
+\pagebreak
+
+\section*{Problem 6}
+
+You have been tasked with iron irradiating HT9, a
+Ferritic-martensitic steel, which is a preferred material for
+advanced fast reactors. The three major constituents in this material
+are: \ch{Fe}, \ch{Cr}, and \ch{Mo}.
+
+\begin{enumerate}[a)]
+\item What is the maximum recoil energy when using
+\SI{4}{\mega\electronvolt} \ch{Fe} as your irradiation ion for these
+three elements?
+\item What energy neutron would be required to get the same recoil energy?
+\end{enumerate}
+
+\pagebreak
+
+\end{document}
