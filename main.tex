@@ -107,26 +107,26 @@
         \hline
         Center-of-mass angle of the scattered & $\theta_c = \pi - 2\phi =
         \pi - \phi_c$ \\
-      projectile  &  When $M_1 \le M)2 \rightarrow \mu \le 1, \theta_c$
-      is defined for all \\
-      & $\theta \le \pi$ and $\theta_c = \theta +
-      \sin^{-1}(\mu\sin(\theta)).$ \\
-      & When $M_1 > M_2 \rightarrow \mu > 1, \theta_c$ is double valued \\
-      & and the laboratory scattering angle is limited to the \\
-      & range $\phi \le \sin^{-1}(1/\mu).$ In this case: \\
-      & $\theta_c + \theta + \sin^{-1}(\mu\sin\theta)$ \\\
-      & or: \\
-      & $\theta_c + \pi + \theta - \sin^{-1}(\mu\sin\theta)$ \\
-      \hline
-    \end{tabular}
+        projectile  &  When $M_1 \le M_2 \rightarrow \mu \le 1, \theta_c$
+        is defined for all \\
+        & $\theta \le \pi$ and $\theta_c = \theta +
+        \sin^{-1}(\mu\sin(\theta)).$ \\
+        & When $M_1 > M_2 \rightarrow \mu > 1, \theta_c$ is double valued \\
+        & and the laboratory scattering angle is limited to the \\
+        & range $\phi \le \sin^{-1}(1/\mu).$ In this case: \\
+        & $\theta_c + \theta + \sin^{-1}(\mu\sin\theta)$ \\\
+        & or: \\
+        & $\theta_c + \pi + \theta - \sin^{-1}(\mu\sin\theta)$ \\
+        \hline
+      \end{tabular}
+    \end{minipage}
+    \hfill
   \end{minipage}
-  \hfill
-\end{minipage}
-\pagebreak
-\vspace*{4cm}
-\begin{center}
-  \input{./src/lab_to_center_of_mass.tex}
-\end{center}
+  \pagebreak
+  \vspace*{4cm}
+  \begin{center}
+    \input{./src/lab_to_center_of_mass.tex}
+  \end{center}
 \end{landscape}
 
 \pagebreak
@@ -134,80 +134,80 @@
 \section*{Problem 1}
 
 \begin{empheq}[box=\fcolorbox{red}{white}]{equation*}
-T = E_0\frac{4M_1M_2}{(M_1+M_2)^2}\sin^2\frac{\theta_c}{2}
+  T = E_0\frac{4M_1M_2}{(M_1+M_2)^2}\sin^2\frac{\theta_c}{2}
 \end{empheq}
 
 \begin{align*}
-T = E_2 = E_0\frac{4M_1M_2}{(M_1+M_2)^2}\cos^2\phi
+  T = E_2 = E_0\frac{4M_1M_2}{(M_1+M_2)^2}\cos^2\phi
 \end{align*}
 
 Show that:
 
 \begin{empheq}[box=\fcolorbox{black}{white}]{equation*}
-\sin^2\left(\frac{\theta_c}{2}\right) = \cos^2\phi
+  \sin^2\left(\frac{\theta_c}{2}\right) = \cos^2\phi
 \end{empheq}
 
 \boxedanswer{
-\begin{align*}
-  T &= E_0\frac{4M_1M_2}{(M_1+M_2)^2}\sin^2\frac{\theta_c}{2} \\
-  T &=E_0\frac{4M_1M_2}{(M_1+M_2)^2}\cos^2\phi \\
-  \cancel{E_0\frac{4M_1M_2}{(M_1+M_2)^2}}\cos^2\phi &=
-  \cancel{E_0\frac{4M_1M_2}{(M_1+M_2)^2}}\sin^2\frac{\theta_c}{2} \\
-  \Aboxed{\cos^2\phi &= \frac{\theta_c}{2}}
-\end{align*}
+  \begin{align*}
+    T &= E_0\frac{4M_1M_2}{(M_1+M_2)^2}\sin^2\frac{\theta_c}{2} \\
+    T &=E_0\frac{4M_1M_2}{(M_1+M_2)^2}\cos^2\phi \\
+    \cancel{E_0\frac{4M_1M_2}{(M_1+M_2)^2}}\cos^2\phi &=
+    \cancel{E_0\frac{4M_1M_2}{(M_1+M_2)^2}}\sin^2\frac{\theta_c}{2} \\
+    \Aboxed{\cos^2\phi &= \frac{\theta_c}{2}}
+  \end{align*}
 }
 
 \pagebreak
 
 \begin{minipage}{\textwidth}
-\begin{minipage}{0.49\textwidth}
-  All reactors produce fast neutrons; some reactors slow them down, others
-  do not.
+  \begin{minipage}{0.49\textwidth}
+    All reactors produce fast neutrons; some reactors slow them down, others
+    do not.
 
-  \textbf{Where fast neutrons come from}
+    \textbf{Where fast neutrons come from}
 
-  In nuclear fission (e.g. U-235, Pu-239);
-  \begin{itemize}
-    \item Neutrons are \textbf{born fast}
-    \item Typical initial energy:
-      \begin{empheq}[box=\fcolorbox{black}{white}]{equation*}
-        E_m \sim \SIrange{1}{2}{\mega\electronvolt}
-      \end{empheq}
-  \end{itemize}
+    In nuclear fission (e.g. U-235, Pu-239);
+    \begin{itemize}
+      \item Neutrons are \textbf{born fast}
+      \item Typical initial energy:
+        \begin{empheq}[box=\fcolorbox{black}{white}]{equation*}
+          E_m \sim \SIrange{1}{2}{\mega\electronvolt}
+        \end{empheq}
+    \end{itemize}
 
-  So \textbf{\SI{100}{\percent} of fission neutrons start out fast.}
-\end{minipage}
-\hfill
-\begin{minipage}{0.49\textwidth}
-  \textbf{What happens next depends on the reactor type}
+    So \textbf{\SI{100}{\percent} of fission neutrons start out fast.}
+  \end{minipage}
+  \hfill
+  \begin{minipage}{0.49\textwidth}
+    \textbf{What happens next depends on the reactor type}
 
-  \begin{enumerate}
-    \item \textbf{Termal reactors (most power reactors)}
-      Examples: light-water reactors, heavy-water reactors,
-      graphite-moderated reactors
+    \begin{enumerate}
+      \item \textbf{Termal reactors (most power reactors)}
+        Examples: light-water reactors, heavy-water reactors,
+        graphite-moderated reactors
 
-      \begin{itemize}
-        \item Fast neutrons are \textbf{slowed down (moderated)} by:
-          \begin{itemize}
-            \item light water
-            \item heavy water
-            \item graphite
-          \end{itemize}
-        \item Resulting neutron population:
-          \begin{itemize}
-            \item Mostly \textbf{thermal neutrons}
-              ($\sim\SI{0.025}{\electronvolt}$)
-            \item But \textbf{fast neutrons still exist:}
-              \begin{itemize}
-                \item near the fuel
-                \item between collisions
-                \item as a high-energy tail of the spectrum
-              \end{itemize}
-          \end{itemize}
-        \item \textbf{Fast neutrons are present but not dominant}
-      \end{itemize}
-  \end{enumerate}
-\end{minipage}
+        \begin{itemize}
+          \item Fast neutrons are \textbf{slowed down (moderated)} by:
+            \begin{itemize}
+              \item light water
+              \item heavy water
+              \item graphite
+            \end{itemize}
+          \item Resulting neutron population:
+            \begin{itemize}
+              \item Mostly \textbf{thermal neutrons}
+                ($\sim\SI{0.025}{\electronvolt}$)
+              \item But \textbf{fast neutrons still exist:}
+                \begin{itemize}
+                  \item near the fuel
+                  \item between collisions
+                  \item as a high-energy tail of the spectrum
+                \end{itemize}
+            \end{itemize}
+          \item \textbf{Fast neutrons are present but not dominant}
+        \end{itemize}
+    \end{enumerate}
+  \end{minipage}
 \end{minipage}
 
 \pagebreak
@@ -219,10 +219,119 @@ colliding head on with:
 
 \begin{enumerate}[a)]
 \item Carbon
+
+  \boxedanswer{
+    \begin{align*}
+      E_2 &= E_0 \left[\frac{4M_1M_2}{(M_1 + M_2)^2}\cos^2\phi\right] \\
+      &
+      \begin{aligned}
+        E_0 &= \SI{2}{\mega\electronvolt} \\
+        M_1 &= \SI{1}{amu} \\
+        M_2 &= \SI{12}{amu} \\
+        \phi &= \SI{0}{\degree} \\
+      \end{aligned} \\
+      E_2 &=
+      (\SI{2}{\mega\electronvolt})\left[\frac{4(\SI{1}{amu})(\SI{12}{amu})}
+      {((\SI{1}{amu}) + (\SI{12}{amu}))^2}\cos^2(\SI{0}{\degree})\right] \\
+      \Aboxed{E_2 &= \SI{0.568047337}{\mega\electronvolt}}
+    \end{align*}
+  }
+
 \item Oxygen
+
+  \boxedanswer{
+    \begin{align*}
+      E_2 &= E_0 \left[\frac{4M_1M_2}{(M_1 + M_2)^2}\cos^2\phi\right] \\
+      &
+      \begin{aligned}
+        E_0 &= \SI{2}{\mega\electronvolt} \\
+        M_1 &= \SI{1}{amu} \\
+        M_2 &= \SI{16}{amu} \\
+        \phi &= \SI{0}{\degree} \\
+      \end{aligned} \\
+      E_2 &=
+      (\SI{2}{\mega\electronvolt})\left[\frac{4(\SI{1}{amu})(\SI{16}{amu})}
+      {((\SI{1}{amu}) + (\SI{16}{amu}))^2}\cos^2(\SI{0}{\degree})\right] \\
+      \Aboxed{E_2 &= \SI{0.442906574}{\mega\electronvolt}}
+    \end{align*}
+  }
+
+  \pagebreak
+
 \item Hydrogen
+
+  \boxedanswer{
+    \begin{align*}
+      E_2 &= E_0 \left[\frac{4M_1M_2}{(M_1 + M_2)^2}\cos^2\phi\right] \\
+      &
+      \begin{aligned}
+        E_0 &= \SI{2}{\mega\electronvolt} \\
+        M_1 &= \SI{1}{amu} \\
+        M_2 &= \SI{1}{amu} \\
+        \phi &= \SI{0}{\degree} \\
+      \end{aligned} \\
+      E_2 &=
+      (\SI{2}{\mega\electronvolt})\left[\frac{4(\SI{1}{amu})(\SI{1}{amu})}
+      {((\SI{1}{amu}) + (\SI{1}{amu}))^2}\cos^2(\SI{0}{\degree})\right] \\
+      \Aboxed{E_2 &= \SI{2}{\mega\electronvolt}}
+    \end{align*}
+  }
+
 \item The elements in heavy water
+
+  \boxedanswer{
+    Deuterium
+    \begin{align*}
+      E_2 &= E_0 \left[\frac{4M_1M_2}{(M_1 + M_2)^2}\cos^2\phi\right] \\
+      &
+      \begin{aligned}
+        E_0 &= \SI{2}{\mega\electronvolt} \\
+        M_1 &= \SI{1}{amu} \\
+        M_2 &= \SI{2}{amu} \\
+        \phi &= \SI{0}{\degree} \\
+      \end{aligned} \\
+      E_2 &=
+      (\SI{2}{\mega\electronvolt})\left[\frac{4(\SI{1}{amu})(\SI{2}{amu})}
+      {((\SI{1}{amu}) + (\SI{2}{amu}))^2}\cos^2(\SI{0}{\degree})\right] \\
+      \Aboxed{E_2 &= \SI{1.777777778}{\mega\electronvolt}}
+    \end{align*}
+
+    Oxygen
+    \begin{align*}
+      E_2 &= E_0 \left[\frac{4M_1M_2}{(M_1 + M_2)^2}\cos^2\phi\right] \\
+      &
+      \begin{aligned}
+        E_0 &= \SI{2}{\mega\electronvolt} \\
+        M_1 &= \SI{1}{amu} \\
+        M_2 &= \SI{16}{amu} \\
+        \phi &= \SI{0}{\degree} \\
+      \end{aligned} \\
+      E_2 &=
+      (\SI{2}{\mega\electronvolt})\left[\frac{4(\SI{1}{amu})(\SI{16}{amu})}
+      {((\SI{1}{amu}) + (\SI{16}{amu}))^2}\cos^2(\SI{0}{\degree})\right] \\
+      \Aboxed{E_2 &= \SI{0.442906574}{\mega\electronvolt}}
+    \end{align*}
+  }
+
 \item Iron
+
+  \boxedanswer{
+    \begin{align*}
+      E_2 &= E_0 \left[\frac{4M_1M_2}{(M_1 + M_2)^2}\cos^2\phi\right] \\
+      &
+      \begin{aligned}
+        E_0 &= \SI{2}{\mega\electronvolt} \\
+        M_1 &= \SI{1}{amu} \\
+        M_2 &= \SI{56}{amu} \\
+        \phi &= \SI{0}{\degree} \\
+      \end{aligned} \\
+      E_2 &=
+      (\SI{2}{\mega\electronvolt})\left[\frac{4(\SI{1}{amu})(\SI{56}{amu})}
+      {((\SI{1}{amu}) + (\SI{56}{amu}))^2}\cos^2(\SI{0}{\degree})\right] \\
+      \Aboxed{E_2 &= \SI{0.137888581}{\mega\electronvolt}}
+    \end{align*}
+  }
+
 \end{enumerate}
 
 \pagebreak
@@ -230,6 +339,15 @@ colliding head on with:
 \section*{Problem 3}
 
 Why are C, water, and heavy water chosen as moderators in fission reactors?
+
+\boxedanswer{
+\textbf{Carbon, water, and heavy water all have relatively low atomic
+  weights. Carbon (\SI{12}{amu}), Hydrogen (\SI{1}{amu}), Oxygen
+  (\SI{16}{amu}), and Deuterium (\SI{2}{amu}). This allows neutron collisions
+  with these elements to transfer more energy, slowing down neutrons more
+  quickly. This increases the population of thermal neutrons, increasing the
+absorption cross section of U-235 which increases reactor power.}
+}
 
 \pagebreak
 
@@ -240,9 +358,77 @@ neutron colliding with hydrogen, where hydrogen is:
 
 \begin{enumerate}[a)]
 \item Scattered at \SI{10}{\degree}
+
+\boxedanswer{
+  \begin{align*}
+    E_2 &= E_0 \left[\frac{4M_1M_2}{(M_1 + M_2)^2}\cos^2\phi\right] \\
+    &
+    \begin{aligned}
+      E_0 &= \SI{2}{\mega\electronvolt} \\
+      M_1 &= \SI{1}{amu} \\
+      M_2 &= \SI{1}{amu} \\
+      \phi &= \SI{10}{\degree} \\
+    \end{aligned} \\
+    E_2 &= (\SI{2}{\mega\electronvolt})\left[\frac{4(\SI{1}{amu})(\SI{1}{amu})}
+    {((\SI{1}{amu}) + (\SI{1}{amu}))^2}\cos^2(\SI{10}{\degree})\right] \\
+    \Aboxed{E_2 &= \SI{1.93969}{\mega\electronvolt}}
+  \end{align*}
+}
+
 \item Scattered at \SI{30}{\degree}
+
+\boxedanswer{
+  \begin{align*}
+    E_2 &= E_0 \left[\frac{4M_1M_2}{(M_1 + M_2)^2}\cos^2\phi\right] \\
+    &
+    \begin{aligned}
+      E_0 &= \SI{2}{\mega\electronvolt} \\
+      M_1 &= \SI{1}{amu} \\
+      M_2 &= \SI{1}{amu} \\
+      \phi &= \SI{30}{\degree} \\
+    \end{aligned} \\
+    E_2 &= (\SI{2}{\mega\electronvolt})\left[\frac{4(\SI{1}{amu})(\SI{1}{amu})}
+    {((\SI{1}{amu}) + (\SI{1}{amu}))^2}\cos^2(\SI{30}{\degree})\right] \\
+    \Aboxed{E_2 &= \SI{1.5}{\mega\electronvolt}}
+  \end{align*}
+}
+
+\pagebreak
+
 \item Scattered at \SI{60}{\degree}
+
+\boxedanswer{
+  \begin{align*}
+    E_2 &= E_0 \left[\frac{4M_1M_2}{(M_1 + M_2)^2}\cos^2\phi\right] \\
+    &
+    \begin{aligned}
+      E_0 &= \SI{2}{\mega\electronvolt} \\
+      M_1 &= \SI{1}{amu} \\
+      M_2 &= \SI{1}{amu} \\
+      \phi &= \SI{60}{\degree} \\
+    \end{aligned} \\
+    E_2 &= (\SI{2}{\mega\electronvolt})\left[\frac{4(\SI{1}{amu})(\SI{1}{amu})}
+    {((\SI{1}{amu}) + (\SI{1}{amu}))^2}\cos^2(\SI{60}{\degree})\right] \\
+    \Aboxed{E_2 &= \SI{0.5}{\mega\electronvolt}}
+  \end{align*}
+}
 \item Scattered at \SI{88}{\degree}
+
+\boxedanswer{
+  \begin{align*}
+    E_2 &= E_0 \left[\frac{4M_1M_2}{(M_1 + M_2)^2}\cos^2\phi\right] \\
+    &
+    \begin{aligned}
+      E_0 &= \SI{2}{\mega\electronvolt} \\
+      M_1 &= \SI{1}{amu} \\
+      M_2 &= \SI{1}{amu} \\
+      \phi &= \SI{88}{\degree} \\
+    \end{aligned} \\
+    E_2 &= (\SI{2}{\mega\electronvolt})\left[\frac{4(\SI{1}{amu})(\SI{1}{amu})}
+    {((\SI{1}{amu}) + (\SI{1}{amu}))^2}\cos^2(\SI{88}{\degree})\right] \\
+    \Aboxed{E_2 &= \SI{0.002436}{\mega\electronvolt}}
+  \end{align*}
+}
 \end{enumerate}
 
 \pagebreak
@@ -251,6 +437,94 @@ neutron colliding with hydrogen, where hydrogen is:
 
 What are the scattering angles of the neutron for the four scattering
 events listed in Problem 4?
+
+\begin{enumerate}[a)]
+\item Scattered at \SI{10}{\degree}
+
+\boxedanswer{
+\begin{align*}
+  \theta &= \sin^{-1}\left[\sin\phi\frac{M_1E_1}{M_2E_2}\right]^{1/2} \\
+  &
+  \begin{aligned}
+    M_1 &= \SI{1}{amu} \\
+    E_1 &= E_0 - E_2 = \SI{2}{\mega\electronvolt} -
+    \SI{1.93969}{\mega\electronvolt} = \SI{0.06031}{\mega\electronvolt} \\
+    M_2 &= \SI{1}{amu} \\
+    E_2 &= \SI{1.93969}{\mega\electronvolt} \\
+    \phi &= \SI{10}{\degree} \\
+  \end{aligned} \\
+  \theta &=
+  \sin^{-1}\left[\sin(\SI{10}{\degree})\frac{(\SI{1}{amu})(\SI{0.06031}{\mega\electronvolt})}
+  {(\SI{1}{amu})(\SI{1.93969}{\mega\electronvolt})}\right]^{-1/2} \\
+  \Aboxed{\theta &= \SI{80}{\degree}}
+\end{align*}
+}
+
+\item Scattered at \SI{30}{\degree}
+
+\boxedanswer{
+\begin{align*}
+  \theta &= \sin^{-1}\left[\sin\phi\frac{M_1E_1}{M_2E_2}\right]^{1/2} \\
+  &
+  \begin{aligned}
+    M_1 &= \SI{1}{amu} \\
+    E_1 &= E_0 - E_2 = \SI{2}{\mega\electronvolt} -
+    \SI{1.5}{\mega\electronvolt} = \SI{0.5}{\mega\electronvolt} \\
+    M_2 &= \SI{1}{amu} \\
+    E_2 &= \SI{1.5}{\mega\electronvolt} \\
+    \phi &= \SI{30}{\degree} \\
+  \end{aligned} \\
+  \theta &=
+  \sin^{-1}\left[\sin(\SI{30}{\degree})\frac{(\SI{1}{amu})(\SI{0.5}{\mega\electronvolt})}
+  {(\SI{1}{amu})(\SI{1.5}{\mega\electronvolt})}\right]^{-1/2} \\
+  \Aboxed{\theta &= \SI{60}{\degree}}
+\end{align*}
+}
+
+\pagebreak
+\item Scattered at \SI{60}{\degree}
+
+\boxedanswer{
+\begin{align*}
+  \theta &= \sin^{-1}\left[\sin\phi\frac{M_1E_1}{M_2E_2}\right]^{1/2} \\
+  &
+  \begin{aligned}
+    M_1 &= \SI{1}{amu} \\
+    E_1 &= E_0 - E_2 = \SI{2}{\mega\electronvolt} -
+    \SI{0.5}{\mega\electronvolt} = \SI{1.5}{\mega\electronvolt} \\
+    M_2 &= \SI{1}{amu} \\
+    E_2 &= \SI{0.5}{\mega\electronvolt} \\
+    \phi &= \SI{60}{\degree} \\
+  \end{aligned} \\
+  \theta &=
+  \sin^{-1}\left[\sin(\SI{60}{\degree})\frac{(\SI{1}{amu})(\SI{1.5}{\mega\electronvolt})}
+  {(\SI{1}{amu})(\SI{0.5}{\mega\electronvolt})}\right]^{-1/2} \\
+  \Aboxed{\theta &= \SI{30}{\degree}}
+\end{align*}
+}
+
+\item Scattered at \SI{88}{\degree}
+
+\boxedanswer{
+\begin{align*}
+  \theta &= \sin^{-1}\left[\sin\phi\frac{M_1E_1}{M_2E_2}\right]^{1/2} \\
+  &
+  \begin{aligned}
+    M_1 &= \SI{1}{amu} \\
+    E_1 &= E_0 - E_2 = \SI{2}{\mega\electronvolt} -
+    \SI{0.00244}{\mega\electronvolt} = \SI{1.99756}{\mega\electronvolt} \\
+    M_2 &= \SI{1}{amu} \\
+    E_2 &= \SI{0.00244}{\mega\electronvolt} \\
+    \phi &= \SI{88}{\degree} \\
+  \end{aligned} \\
+  \theta &=
+  \sin^{-1}\left[\sin(\SI{88}{\degree})\frac{(\SI{1}{amu})(\SI{1.99756}{\mega\electronvolt})}
+  {(\SI{1}{amu})(\SI{0.00244}{\mega\electronvolt})}\right]^{-1/2} \\
+  \Aboxed{\theta &= \SI{2}{\degree}}
+\end{align*}
+}
+
+\end{enumerate}
 
 \pagebreak
 
@@ -265,7 +539,112 @@ are: \ch{Fe}, \ch{Cr}, and \ch{Mo}.
 \item What is the maximum recoil energy when using
 \SI{4}{\mega\electronvolt} \ch{Fe} as your irradiation ion for these
 three elements?
+
+\boxedanswer{
+
+For \ch{Fe}:
+\begin{align*}
+E_2 &= E_0\frac{4M_1M_2}{(M_1 + M_2)^2}\cos^2\phi \\
+&
+\begin{aligned}
+  E_0 &= \SI{4}{\mega\electronvolt} \\
+  M_1 &= \SI{56}{amu} \\
+  M_2 &= \SI{56}{amu} \\
+  \phi &= \SI{0}{\degree} \\
+\end{aligned} \\
+E_2 &=
+(\SI{4}{\mega\electronvolt})\frac{4(\SI{56}{amu})(\SI{56}{amu})}{((\SI{56}{amu})
++ (\SI{56}{amu}))^2}\cos^2(\SI{0}{\degree}) \\
+\Aboxed{E_2 &= \SI{4.0}{\mega\electronvolt}} \\
+\end{align*}
+
+For Cr:
+\begin{align*}
+E_2 &= E_0\frac{4M_1M_2}{(M_1 + M_2)^2}\cos^2\phi \\
+&
+\begin{aligned}
+  E_0 &= \SI{4}{\mega\electronvolt} \\
+  M_1 &= \SI{56}{amu} \\
+  M_2 &= \SI{52}{amu} \\
+  \phi &= \SI{0}{\degree} \\
+\end{aligned} \\
+E_2 &=
+(\SI{4}{\mega\electronvolt})\frac{4(\SI{56}{amu})(\SI{52}{amu})}{((\SI{56}{amu})
++ (\SI{52}{amu}))^2}\cos^2(\SI{0}{\degree}) \\
+\Aboxed{E_2 &= \SI{3.9945}{\mega\electronvolt}} \\
+\end{align*}
+
+For Mo:
+\begin{align*}
+E_2 &= E_0\frac{4M_1M_2}{(M_1 + M_2)^2}\cos^2\phi \\
+&
+\begin{aligned}
+  E_0 &= \SI{4}{\mega\electronvolt} \\
+  M_1 &= \SI{56}{amu} \\
+  M_2 &= \SI{96}{amu} \\
+  \phi &= \SI{0}{\degree} \\
+\end{aligned} \\
+E_2 &=
+(\SI{4}{\mega\electronvolt})\frac{4(\SI{56}{amu})(\SI{96}{amu})}{((\SI{56}{amu})
++ (\SI{96}{amu}))^2}\cos^2(\SI{0}{\degree}) \\
+\Aboxed{E_2 &= \SI{3.723}{\mega\electronvolt}} \\
+\end{align*}
+}
+
+\pagebreak
+
 \item What energy neutron would be required to get the same recoil energy?
+
+\boxedanswer{
+
+For Fe:
+\begin{align*}
+E_2 &= E_0\frac{4M_1M_2}{(M_1 + M_2)^2}\cos^2\phi \\
+E_0 &= E_2\frac{(M_1 + M_2)^2}{4M_1M_2\cos^2\phi} \\
+&
+\begin{aligned}
+  E_2 &= \SI{4.0}{\mega\electronvolt} \\
+  M_1 &= \SI{1}{amu} \\
+  M_2 &= \SI{56}{amu} \\
+  \phi  &= \SI{0}{\degree} \\
+\end{aligned} \\
+E_0 &= (\SI{4.0}{\mega\electronvolt})\frac{((\SI{1}{amu}) + (\SI{56}{amu}))^2}
+{4(\SI{1}{amu})(\SI{56}{amu})\cos^2(\SI{0}{\degree})} \\
+\Aboxed{E_0 &= \SI{58.018}{\mega\electronvolt}}
+\end{align*}
+
+For Cr:
+\begin{align*}
+E_0 &= E_2\frac{(M_1 + M_2)^2}{4M_1M_2\cos^2\phi} \\
+&
+\begin{aligned}
+  E_2 &= \SI{3.9945}{\mega\electronvolt} \\
+  M_1 &= \SI{1}{amu} \\
+  M_2 &= \SI{52}{amu} \\
+  \phi  &= \SI{0}{\degree} \\
+\end{aligned} \\
+E_0 &= (\SI{3.9945}{\mega\electronvolt})\frac{((\SI{1}{amu}) +
+(\SI{52}{amu}))^2}
+{4(\SI{1}{amu})(\SI{52}{amu})\cos^2(\SI{0}{\degree})} \\
+\Aboxed{E_0 &= \SI{53.945}{\mega\electronvolt}}
+\end{align*}
+
+For Mo:
+\begin{align*}
+E_0 &= E_2\frac{(M_1 + M_2)^2}{4M_1M_2\cos^2\phi} \\
+&
+\begin{aligned}
+  E_2 &= \SI{3.723}{\mega\electronvolt} \\
+  M_1 &= \SI{1}{amu} \\
+  M_2 &= \SI{96}{amu} \\
+  \phi  &= \SI{0}{\degree} \\
+\end{aligned} \\
+E_0 &= (\SI{3.723}{\mega\electronvolt})\frac{((\SI{1}{amu}) + (\SI{96}{amu}))^2}
+{4(\SI{1}{amu})(\SI{96}{amu})\cos^2(\SI{0}{\degree})} \\
+\Aboxed{E_0 &= \SI{91.223}{\mega\electronvolt}}
+\end{align*}
+
+}
 \end{enumerate}
 
 \pagebreak
