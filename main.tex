@@ -153,7 +153,7 @@ Show that:
     T &=E_0\frac{4M_1M_2}{(M_1+M_2)^2}\cos^2\phi \\
     \cancel{E_0\frac{4M_1M_2}{(M_1+M_2)^2}}\cos^2\phi &=
     \cancel{E_0\frac{4M_1M_2}{(M_1+M_2)^2}}\sin^2\frac{\theta_c}{2} \\
-    \Aboxed{\cos^2\phi &= \frac{\theta_c}{2}}
+    \Aboxed{\cos^2\phi &= \sin^2\left(\frac{\theta_c}{2}\right)}
   \end{align*}
 }
 
@@ -438,24 +438,23 @@ neutron colliding with hydrogen, where hydrogen is:
 What are the scattering angles of the neutron for the four scattering
 events listed in Problem 4?
 
+For elastic scattering of equal masses ($M_1 = M_2$), conservation of
+energy and momentum gives the relationship:
+\[
+\theta + \phi = \frac{\pi}{2}
+\]
+or equivalently:
+\[
+\theta = \frac{\pi}{2} - \phi
+\]
+
 \begin{enumerate}[a)]
+
 \item Scattered at \SI{10}{\degree}
 
 \boxedanswer{
 \begin{align*}
-  \theta &= \sin^{-1}\left[\sin\phi\frac{M_1E_1}{M_2E_2}\right]^{1/2} \\
-  &
-  \begin{aligned}
-    M_1 &= \SI{1}{amu} \\
-    E_1 &= E_0 - E_2 = \SI{2}{\mega\electronvolt} -
-    \SI{1.93969}{\mega\electronvolt} = \SI{0.06031}{\mega\electronvolt} \\
-    M_2 &= \SI{1}{amu} \\
-    E_2 &= \SI{1.93969}{\mega\electronvolt} \\
-    \phi &= \SI{10}{\degree} \\
-  \end{aligned} \\
-  \theta &=
-  \sin^{-1}\left[\sin(\SI{10}{\degree})\frac{(\SI{1}{amu})(\SI{0.06031}{\mega\electronvolt})}
-  {(\SI{1}{amu})(\SI{1.93969}{\mega\electronvolt})}\right]^{-1/2} \\
+  \theta &= \SI{90}{\degree} - \SI{10}{\degree} \\
   \Aboxed{\theta &= \SI{80}{\degree}}
 \end{align*}
 }
@@ -464,41 +463,18 @@ events listed in Problem 4?
 
 \boxedanswer{
 \begin{align*}
-  \theta &= \sin^{-1}\left[\sin\phi\frac{M_1E_1}{M_2E_2}\right]^{1/2} \\
-  &
-  \begin{aligned}
-    M_1 &= \SI{1}{amu} \\
-    E_1 &= E_0 - E_2 = \SI{2}{\mega\electronvolt} -
-    \SI{1.5}{\mega\electronvolt} = \SI{0.5}{\mega\electronvolt} \\
-    M_2 &= \SI{1}{amu} \\
-    E_2 &= \SI{1.5}{\mega\electronvolt} \\
-    \phi &= \SI{30}{\degree} \\
-  \end{aligned} \\
-  \theta &=
-  \sin^{-1}\left[\sin(\SI{30}{\degree})\frac{(\SI{1}{amu})(\SI{0.5}{\mega\electronvolt})}
-  {(\SI{1}{amu})(\SI{1.5}{\mega\electronvolt})}\right]^{-1/2} \\
+  \theta &= \SI{90}{\degree} - \SI{30}{\degree} \\
   \Aboxed{\theta &= \SI{60}{\degree}}
 \end{align*}
 }
 
 \pagebreak
+
 \item Scattered at \SI{60}{\degree}
 
 \boxedanswer{
 \begin{align*}
-  \theta &= \sin^{-1}\left[\sin\phi\frac{M_1E_1}{M_2E_2}\right]^{1/2} \\
-  &
-  \begin{aligned}
-    M_1 &= \SI{1}{amu} \\
-    E_1 &= E_0 - E_2 = \SI{2}{\mega\electronvolt} -
-    \SI{0.5}{\mega\electronvolt} = \SI{1.5}{\mega\electronvolt} \\
-    M_2 &= \SI{1}{amu} \\
-    E_2 &= \SI{0.5}{\mega\electronvolt} \\
-    \phi &= \SI{60}{\degree} \\
-  \end{aligned} \\
-  \theta &=
-  \sin^{-1}\left[\sin(\SI{60}{\degree})\frac{(\SI{1}{amu})(\SI{1.5}{\mega\electronvolt})}
-  {(\SI{1}{amu})(\SI{0.5}{\mega\electronvolt})}\right]^{-1/2} \\
+  \theta &= \SI{90}{\degree} - \SI{60}{\degree} \\
   \Aboxed{\theta &= \SI{30}{\degree}}
 \end{align*}
 }
@@ -507,19 +483,7 @@ events listed in Problem 4?
 
 \boxedanswer{
 \begin{align*}
-  \theta &= \sin^{-1}\left[\sin\phi\frac{M_1E_1}{M_2E_2}\right]^{1/2} \\
-  &
-  \begin{aligned}
-    M_1 &= \SI{1}{amu} \\
-    E_1 &= E_0 - E_2 = \SI{2}{\mega\electronvolt} -
-    \SI{0.00244}{\mega\electronvolt} = \SI{1.99756}{\mega\electronvolt} \\
-    M_2 &= \SI{1}{amu} \\
-    E_2 &= \SI{0.00244}{\mega\electronvolt} \\
-    \phi &= \SI{88}{\degree} \\
-  \end{aligned} \\
-  \theta &=
-  \sin^{-1}\left[\sin(\SI{88}{\degree})\frac{(\SI{1}{amu})(\SI{1.99756}{\mega\electronvolt})}
-  {(\SI{1}{amu})(\SI{0.00244}{\mega\electronvolt})}\right]^{-1/2} \\
+  \theta &= \SI{90}{\degree} - \SI{88}{\degree} \\
   \Aboxed{\theta &= \SI{2}{\degree}}
 \end{align*}
 }
@@ -646,7 +610,5 @@ E_0 &= (\SI{3.723}{\mega\electronvolt})\frac{((\SI{1}{amu}) + (\SI{96}{amu}))^2}
 
 }
 \end{enumerate}
-
-\pagebreak
 
 \end{document}
